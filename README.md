@@ -1,5 +1,3 @@
-[![ReadMeSupportPalestine](https://github.com/Safouene1/support-palestine-banner/blob/master/banner-support.svg)](https://github.com/Safouene1/support-palestine-banner)
-
 [![Website Preview](https://github.com/asadamatic/asadamatic/blob/master/assets/header_image.png)](https://asadamatic.web.app)
 
 ## StackOverflow Stats
